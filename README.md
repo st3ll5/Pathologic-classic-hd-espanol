@@ -11,7 +11,7 @@ Como va el proyecto:
 
 > El Interfaz y Menú inicial, redibujado en español
 
-> Todas las escenas con voz , como el prologo, las 11 funciones de teatro, la escena final y el video de derrota. Están completamente subtitulados y hay 2 versiones ya que el tiempo de los subtítulos es diferente para el audio en Ingles o Ruso
+> Todas las escenas con voz (LOS SUBTITULOS SE PONEN Y SE QUITAN CON LA TELCA T) , como el prologo, las 11 funciones de teatro, la escena final y el video de derrota. Están completamente subtitulados y hay 2 versiones ya que el tiempo de los subtítulos es diferente para el audio en Ingles o Ruso
 
 Cosas que me faltan o pienso cambiar con el tiempo:
 > Subtitular 960 frases cortas que dicen los personajes al empezar a hablar contigo . Pienso subtitularlas a futuro
