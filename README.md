@@ -1,4 +1,4 @@
-# Pathologic-classic-hd-espanol
+# Pathologic-classic-hd-español
 Pathologic Classic HD en español neutro, traducido desde cero siguiendo el ruso principalmente 
 
 Hice la traducción en un español neutro para que no hubiera modismos regionales pero con excepciones por ejemplo (en el sermón arcaico del agitador usé "vosotros" a propósito, porque imita el lenguaje de iglesia) , y ya que Pathologic tiene un lenguaje extraño y teatral preferí hacerlo así.
