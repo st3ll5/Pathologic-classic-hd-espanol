@@ -25,7 +25,9 @@ Créditos:
 
 >Pathologic Classic HD: traducción al español. Parche gratuito de fans, sin fines de lucro y sin afiliación con los creadores del juego.
 >Juego original: Ice-Pick Lodge.
->Traducción y edición: BERNAL 
+
+>Traducción y edición: BERNAL
+
 >Agradecimientos: a los autores del parche no oficial en español de Pathologic 2 : https://steamcommunity.com/sharedfiles/filedetails/?id=2570535470
 >Que utilice como referencia algunos términos que ellos usaron ya que me encantaron cuando jugué el Pathologic 2 con su parche.
 
