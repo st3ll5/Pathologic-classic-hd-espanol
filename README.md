@@ -24,6 +24,7 @@ Cosas que me faltan o pienso cambiar con el tiempo:
 Créditos:
 
 >Pathologic Classic HD: traducción al español. Parche gratuito de fans, sin fines de lucro y sin afiliación con los creadores del juego.
+
 >Juego original: Ice-Pick Lodge.
 
 >Traducción y edición: BERNAL
@@ -32,11 +33,16 @@ Créditos:
 >Que utilice como referencia algunos términos que ellos usaron ya que me encantaron cuando jugué el Pathologic 2 con su parche.
 
 Términos que utilice del parche Phatologic 2:
-Títulos: el Arúspice, la Impostora, el Licenciado, el Ejecutor, la Inquisidora, el Destripador, la Patrona, la Madre Superiora.
-Lugares y conceptos: el Dogma, la Tierra, las Líneas, el Poliedro, el Termitero, el Matadero, la Catedral, el Teatro, el Crisol, Utroba.
-Apodos: Grifo, Arisca, Pústula, Alma.
-Hierbas: twyra y twyrin.
-palabras de la estepa sin traducir
+
+>Títulos: el Arúspice, la Impostora, el Licenciado, el Ejecutor, la Inquisidora, el Destripador, la Patrona, la Madre Superiora.
+
+>Lugares y conceptos: el Dogma, la Tierra, las Líneas, el Poliedro, el Termitero, el Matadero, la Catedral, el Teatro, el Crisol, Utroba.
+
+>Apodos: Grifo, Arisca, Pústula, Alma.
+
+>Hierbas: twyra y twyrin.
+
+>palabras de la estepa sin traducir
 
 ACLARO: De su parche solo se tomaron los nombres y términos listados arriba . Las frases, diálogos y descripciones de este parche se tradujeron desde cero.
 
